@@ -1,5 +1,4 @@
 import axios, { AxiosInstance, AxiosRequestConfig, AxiosResponse } from "axios";
-import Cookies from "js-cookie";
 import { message } from "antd";
 
 interface ApiResponse<T> {
