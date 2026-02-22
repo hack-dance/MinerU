@@ -1,4 +1,4 @@
-import { Popover, Tooltip } from 'antd';
+import { Tooltip } from 'antd';
 import React, { useRef, useState } from 'react';
 import styles from './index.module.scss';
 
@@ -41,7 +41,7 @@ export const TextTooltip = (props: ITextTooltip) => {
   const [clickable, setClickable] = useState(false);
   function calcEllipsised() {
     // 没有被截断
-    if (tooltipRef!?.current!?.scrollWidth > tooltipRef!?.current!?.clientWidth) {
+    if (tooltipRef?.current?.scrollWidth > tooltipRef?.current?.clientWidth) {
       setClickable(true);
     } else {
       setClickable(false);
